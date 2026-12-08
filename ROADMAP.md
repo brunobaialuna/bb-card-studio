@@ -15,3 +15,9 @@ Aplicativo universal de criação de CCG/TCG, independente de franquias.
 - Perfis de gráfica: A4, couchê 300 g/m² fosco, 63×88 mm, nove cartas quando couber, escala 100%, marcas de corte e sangria configuráveis.
 - Guias de canto arredondado, área segura e sangria; arte retangular por padrão para corte e arredondamento físicos antes da colagem.
 - Backup completo, migrações, testes mobile, PWA offline e validação de impressão.
+
+## v0.2.1 — ajustes do editor
+- Shift e opção de proporção fixa para redimensionamento.
+- Novas formas e controle de opacidade.
+- Confirmação local e miniatura do verso vinculado.
+- Testes manuais pendentes.
