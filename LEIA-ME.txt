@@ -1,0 +1,9 @@
+BB Card Studio v0.1
+
+Para publicar: extraia o ZIP e envie index.html, manifest.json, sw.js e os dois ícones para o mesmo diretório de uma hospedagem HTTPS estática (por exemplo, GitHub Pages). Abra a URL no Chrome Android, menu > Instalar aplicativo ou Adicionar à tela inicial. O primeiro acesso precisa de internet.
+
+Para um teste local: abra index.html no navegador (não no visualizador de documentos). Alguns navegadores bloqueiam IndexedDB em arquivos locais; nesse caso use HTTPS. O modo offline instalável exige HTTPS ou localhost.
+
+Fluxo: Coleções > Templates (importe fundo/moldura e verso, configure campos e salve) > Criar carta (importe arte e salve) > Impressão (selecione cartas e exporte PDF). Imprima o PDF em tamanho real, sem ajuste de página. O PDF usa RGB e JPEG de alta qualidade. Não há sangria entre as cartas nesta versão. Faça backups regulares; limpar os dados do navegador pode apagar suas coleções. Não há sincronização entre dispositivos.
+
+Versão inicial: sintaxe JavaScript verificada; ainda requer testes reais no Chrome Android, instalação PWA e impressão de prova.
